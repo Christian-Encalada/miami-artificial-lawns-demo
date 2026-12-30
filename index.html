@@ -793,7 +793,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         nav_benefits: "Beneficios",
         nav_contact: "Contacto",
         hero_badge: "Miami-Dade y Sur de Florida",
-        hero_title: "Césped verde y impecable para disfrutar tu hogar en Miami.",
+        hero_title: "Césped verde e impecable para disfrutar tu hogar en Miami.",
         hero_subtitle: "Miami Artificial Lawns, LLC instala grama artificial de aspecto natural para residencias, terrazas de piscina, áreas de mascotas, putting greens y espacios comerciales en Miami-Dade.",
         hero_cta_estimator: "Probar Estimador",
         hero_cta_call: "Llamar (305) 744-1042",
@@ -912,8 +912,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       const maxTotal = Math.round((sqft * rate.max) / 100) * 100;
 
       const unit = currentLang === 'es' ? 'pies²' : 'sq ft';
-      areaDisplay.textContent = `${sqft.toLocaleString()} ${unit}`;
-      priceDisplay.textContent = `$${minTotal.toLocaleString()} – $${maxTotal.toLocaleString()}`;
+      areaDisplay.textContent = `${sqft.toLocaleString('en-US')} ${unit}`;
+      priceDisplay.textContent = `$${minTotal.toLocaleString('en-US')} – $${maxTotal.toLocaleString('en-US')}`;
     }
 
     document.getElementById('est-turf-type').addEventListener('change', updateEstimator);
